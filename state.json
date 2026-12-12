@@ -1,5 +1,5 @@
 {
-  "nextTopic": 4,
+  "nextTopic": 7,
   "history": [
     {
       "date": "2026-10-06",
@@ -165,8 +165,23 @@
       "date": "2026-12-04",
       "topic": "cómo calcular el ROI de un proyecto de automatización",
       "hook": "Sin medir el antes, no hay ROI"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "tareas repetitivas de oficina que hoy se pueden automatizar en una semana",
+      "hook": "Tu bandeja compartida no necesita un repartidor"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "IA aplicada a atención al cliente sin perder el trato humano",
+      "hook": "Que nadie tenga que repetir su problema"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "por qué tus datos importan más que el modelo de IA que elijas",
+      "hook": "El modelo lo cambias en una tarde"
     }
   ],
-  "lastPhoto": "unsplash-1632835221132-44fb13f1cadd.jpg",
-  "week": "2026-12-07"
+  "lastPhoto": "unsplash-1633113214698-485cdb2f56fd.jpg",
+  "week": "2026-12-14"
 }
