@@ -1,5 +1,5 @@
 {
-  "nextTopic": 10,
+  "nextTopic": 13,
   "history": [
     {
       "date": "2026-10-06",
@@ -195,8 +195,23 @@
       "date": "2026-12-18",
       "topic": "mitos sobre la IA en empresas B2B",
       "hook": "La IA que exige otra pestaña no se usa"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "cómo elegir el primer proceso a automatizar en tu empresa",
+      "hook": "Tu primer automatismo debe poder fallar sin drama"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "IA y protección de datos (RGPD): qué tener en cuenta antes de empezar",
+      "hook": "El RGPD no frena la IA: frena improvisar"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "automatizar la gestión de facturas y documentos con IA",
+      "hook": "Una factura no cuadra con su albarán"
     }
   ],
-  "lastPhoto": "unsplash-1663780887553-f61fb5caa1b0.jpg",
-  "week": "2026-12-21"
+  "lastPhoto": "unsplash-1681569685378-3c18bf84b504.jpg",
+  "week": "2026-12-28"
 }
